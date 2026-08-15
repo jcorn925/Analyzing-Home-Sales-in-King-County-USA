@@ -1,0 +1,15 @@
+# Pinned to a stack compatible with this 2020-era course notebook.
+# The notebook relies on pandas 1.x semantics (e.g. df.corr() silently
+# dropping non-numeric columns, df.drop(axis=..., columns=...), and
+# Series.replace(..., inplace=True) on a column), which changed in
+# pandas 2.x/3.x. These versions require Python 3.11.
+numpy==1.24.4
+pandas==1.5.3
+scipy==1.10.1
+scikit-learn==1.2.2
+matplotlib==3.7.5
+seaborn==0.12.2
+jupyter==1.0.0
+notebook==7.2.2
+nbconvert==7.16.4
+ipykernel==6.29.5
